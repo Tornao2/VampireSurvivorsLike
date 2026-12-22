@@ -1,37 +1,28 @@
-# Technologies
+# Vampire Survivors Like
 
-Project is created with the use of c++ programing language, SFML3 library for window management, audio management and program screen management, and fastnoiselite library for creating scrolling map tile grids. 
+A 2D survival game inspired by Vampire Survivors, developed in C++ using the SFML 3 library.
 
-Project has been made on Windows 10 with 16:10 screen-ratio being the basis for resolutions.
+## Features
 
-Game is played with keyboard input only.
+- **Character and Map Selection** - Play with different characters and unlock additional characters and maps by progressing through the game.
+- **Weapon and Item System** - Collect weapons and items, improve their stats and unlock weapon evolutions.
+- **Enemy System** - Fight against different types of enemies and periodically spawned mini-bosses.
+- **Power-Ups** - Collect items dropped by mini-bosses, including healing, experience, coins and other special effects.
+- **Persistent Progression** - Earn coins and use them to purchase permanent character upgrades that carry over between sessions.
+- **Save System** - Store game progress, unlocked content and settings between sessions.
+- **Settings** - Customize resolution, display mode, sound volume and music volume.
+- **Audio** - Background music and sound effects for gameplay and menu interactions.
+- **Game Interface** - In-game HUD displaying health, experience, level and elapsed time, along with menus for managing weapons and items.
 
-# Features
+## Technologies
 
-- Basic file i/o which allows for saving overall game progress(upgrades and unlocks) and default settings.
-- Settings which make you able to change: resolution, screen mode(fullscreen, borderless, windowed) and sound and music volumes
-- Persistent upgrade system between diferent sessions which allows for upgrading basic stats of all characters
-- 2 addtional unlockable maps and 3 characters which are unlocked by beating the previous map or beating the session with a previous character
-- Full sound coverage including looping music
-- In game menu displaying current weapons and items
-- Persistent hud dislaying current hp, xp, level and timer
-- 10 different enemy sprites changed every minute
-- Power-up items dropping from enemy mini-bosses
-- Item and weapon systems which include leveling, changing stats and evolutions
+- C++
+- SFML 3
+- FastNoiseLite
+- Visual Studio
 
-# Gameplay notes
+## Gameplay
 
-Game is fully based on the Vampire survivors indie game and is played only with the use of arrow keys.
+The game is controlled using the keyboard. Each session lasts up to 10 minutes or until the player is defeated. Enemies spawn continuously, while mini-bosses appear periodically and drop power-ups when defeated.
 
-Each session lasts 10 minutes or up until death.
-
-Game includes the weapon evolution system from the original.
-
-Every certain amount of time a mini-boss is spawned which upon death drops power-up items which include healing, hp, evolution chest, bomb which kills all the enemies and coins for use in the persistent upgrade shop
-
-Map layouts are consistent between different sessions and are generated based on the player position.
-
-Enemies which are a certain distance from the player get despawned, unless they are mini-bosses in which case they get teleported to the other side of the screen.
-
-Exiting from the in game menu does not update the coin amount, it is updated upon player's death or victory.
-
+The game features a persistent progression system, allowing players to unlock additional content and improve their characters across multiple sessions.
